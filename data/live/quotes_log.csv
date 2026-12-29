@@ -4049,3 +4049,153 @@ taken_at,kickoff,home,away,book,market,selection,odds
 2026-12-27T16:24:29,2026-12-27T19:00:00,Crystal Palace,Arsenal,market_max,1x2,A,1.44
 2026-12-27T16:24:29,2026-12-27T19:00:00,Crystal Palace,Arsenal,market_max,ou25,O,1.58
 2026-12-27T16:24:29,2026-12-27T19:00:00,Crystal Palace,Arsenal,market_max,ou25,U,2.4
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,bet365,1x2,H,4.75
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,bet365,1x2,D,3.6
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,bet365,1x2,A,1.8
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,bet365,ou25,O,2.1
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,bet365,ou25,U,1.73
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_avg,1x2,H,4.56
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_avg,1x2,D,3.54
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_avg,1x2,A,1.79
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_avg,ou25,O,2.01
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_avg,ou25,U,1.75
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_max,1x2,H,4.75
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_max,1x2,D,3.6
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_max,1x2,A,1.84
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_max,ou25,O,2.1
+2026-12-29T16:51:05,2026-12-29T19:30:00,Hull,Leeds,market_max,ou25,U,1.8
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,bet365,1x2,H,3.2
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,bet365,1x2,D,3.4
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,bet365,1x2,A,2.25
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,bet365,ou25,O,1.8
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,bet365,ou25,U,2.0
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_avg,1x2,H,3.14
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_avg,1x2,D,3.41
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_avg,1x2,A,2.23
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_avg,ou25,O,1.75
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_avg,ou25,U,2.01
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_max,1x2,H,3.25
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_max,1x2,D,3.5
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_max,1x2,A,2.3
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_max,ou25,O,1.8
+2026-12-29T16:51:05,2026-12-29T19:30:00,Tottenham,Brighton,market_max,ou25,U,2.08
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,bet365,1x2,H,5.0
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,bet365,1x2,D,4.33
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,bet365,1x2,A,1.57
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,bet365,ou25,O,1.57
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,bet365,ou25,U,2.38
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_avg,1x2,H,5.04
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_avg,1x2,D,4.24
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_avg,1x2,A,1.59
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_avg,ou25,O,1.55
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_avg,ou25,U,2.36
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_max,1x2,H,5.3
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_max,1x2,D,4.35
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_max,1x2,A,1.62
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_max,ou25,O,1.6
+2026-12-29T16:51:05,2026-12-29T20:15:00,Everton,Man City,market_max,ou25,U,2.4
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,bet365,1x2,H,4.2
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,bet365,1x2,D,4.1
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,bet365,1x2,A,1.75
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,bet365,ou25,O,1.62
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,bet365,ou25,U,2.3
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_avg,1x2,H,4.19
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_avg,1x2,D,3.93
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_avg,1x2,A,1.75
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_avg,ou25,O,1.57
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_avg,ou25,U,2.3
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_max,1x2,H,4.33
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_max,1x2,D,4.1
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_max,1x2,A,1.8
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_max,ou25,O,1.62
+2026-12-29T16:51:05,2026-12-30T19:30:00,Coventry,Brentford,market_max,ou25,U,2.38
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,bet365,1x2,H,3.6
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,bet365,1x2,D,3.75
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,bet365,1x2,A,2.0
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,bet365,ou25,O,1.67
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,bet365,ou25,U,2.2
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_avg,1x2,H,3.46
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_avg,1x2,D,3.69
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_avg,1x2,A,1.98
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_avg,ou25,O,1.63
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_avg,ou25,U,2.19
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_max,1x2,H,3.6
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_max,1x2,D,3.75
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_max,1x2,A,2.05
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_max,ou25,O,1.67
+2026-12-29T16:51:05,2026-12-30T19:30:00,Crystal Palace,Bournemouth,market_max,ou25,U,2.25
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,bet365,1x2,H,6.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,bet365,1x2,D,4.33
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,bet365,1x2,A,1.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,bet365,ou25,O,1.73
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,bet365,ou25,U,2.1
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_avg,1x2,H,6.32
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_avg,1x2,D,4.36
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_avg,1x2,A,1.47
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_avg,ou25,O,1.72
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_avg,ou25,U,2.04
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_max,1x2,H,6.6
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_max,1x2,D,4.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_max,1x2,A,1.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_max,ou25,O,1.75
+2026-12-29T16:51:05,2026-12-30T19:30:00,Fulham,Arsenal,market_max,ou25,U,2.1
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,bet365,1x2,H,1.57
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,bet365,1x2,D,4.33
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,bet365,1x2,A,5.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,bet365,ou25,O,1.67
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,bet365,ou25,U,2.2
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_avg,1x2,H,1.55
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_avg,1x2,D,4.29
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_avg,1x2,A,5.36
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_avg,ou25,O,1.64
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_avg,ou25,U,2.18
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_max,1x2,H,1.62
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_max,1x2,D,4.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_max,1x2,A,5.8
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_max,ou25,O,1.67
+2026-12-29T16:51:05,2026-12-30T19:30:00,Man United,Sunderland,market_max,ou25,U,2.25
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,bet365,1x2,H,2.1
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,bet365,1x2,D,3.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,bet365,1x2,A,3.4
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,bet365,ou25,O,1.8
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,bet365,ou25,U,2.0
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_avg,1x2,H,2.07
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_avg,1x2,D,3.49
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_avg,1x2,A,3.38
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_avg,ou25,O,1.79
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_avg,ou25,U,1.95
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_max,1x2,H,2.12
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_max,1x2,D,3.6
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_max,1x2,A,3.5
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_max,ou25,O,1.84
+2026-12-29T16:51:05,2026-12-30T19:30:00,Newcastle,Nott'm Forest,market_max,ou25,U,2.0
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,bet365,1x2,H,2.55
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,bet365,1x2,D,3.8
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,bet365,1x2,A,2.5
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,bet365,ou25,O,1.44
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,bet365,ou25,U,2.75
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_avg,1x2,H,2.52
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_avg,1x2,D,3.79
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_avg,1x2,A,2.47
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_avg,ou25,O,1.42
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_avg,ou25,U,2.72
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_max,1x2,H,2.63
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_max,1x2,D,3.9
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_max,1x2,A,2.55
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_max,ou25,O,1.48
+2026-12-29T16:51:05,2026-12-30T20:15:00,Aston Villa,Liverpool,market_max,ou25,U,2.75
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,bet365,1x2,H,5.25
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,bet365,1x2,D,4.33
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,bet365,1x2,A,1.6
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,bet365,ou25,O,1.62
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,bet365,ou25,U,2.3
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_avg,1x2,H,4.96
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_avg,1x2,D,4.18
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_avg,1x2,A,1.61
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_avg,ou25,O,1.59
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_avg,ou25,U,2.27
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_max,1x2,H,5.3
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_max,1x2,D,4.33
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_max,1x2,A,1.67
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_max,ou25,O,1.62
+2026-12-29T16:51:05,2026-12-30T20:15:00,Ipswich,Chelsea,market_max,ou25,U,2.35
